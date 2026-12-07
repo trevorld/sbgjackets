@@ -146,6 +146,7 @@ This package also provides functions that locally create playing-card box jacket
 |Polyhedral Dice                  |`pcbj_polyhedral_dice()`   |[CC-BY-ND-4.0](https://creativecommons.org/licenses/by-nd/4.0/)|
 |[Qwixx](https://gamewright.com/product/Qwixx)|`pcbj_qwixx()`             |Personal Use Only |
 |[Spanish Suits: Castilian Pattern](https://i-p-c-s.org/pattern/ps-27.html)|`pcbj_castilian_pattern()` |[CC-BY-4.0](https://creativecommons.org/licenses/by/4.0/)|
+|[Sweet Treats!](https://boardgamegeek.com/boardgame/275551/sweet-treats)|`pcbj_sweet_treats()`      |[CC-BY-NC-4.0](https://creativecommons.org/licenses/by-nc/4.0/)|
 |[Wizard](https://www.usgamesinc.com/original-wizard-r-card-game.html)|`pcbj_wizard()`            |Personal Use Only |
 
 

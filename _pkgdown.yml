@@ -35,6 +35,7 @@ reference:
         - pcbj_fox_in_the_forest
         - pcbj_mahjong
         - pcbj_qwixx
+        - pcbj_sweet_treats
         - pcbj_wizard
     - title: 'Generate print-and-play origami playing card wallets'
       desc: ''

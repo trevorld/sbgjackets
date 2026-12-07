@@ -59,6 +59,7 @@ Functions to create small box game (SBG) jackets under Creative Commons licenses
   + `pcbj_pinochle()`
   + `pcbj_poker()`
   + `pcbj_polyhedral_dice()`
+  + `pcbj_sweet_treats()`
 
 * Functions to create Card Wallet jackets (#14):
 
